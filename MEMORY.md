@@ -6,7 +6,7 @@
   Branch `splaisan/2-bot-thom-code-risks-fix-3-real-findings`. The 3 SC1089 Findings are fixed:
   each `vcf2index {` header is now `vcf2index() {`. Check: `bash tests/test_botthom_findings.sh`
   prints 6 PASS lines. Next: pull request with `Closes #2`, then merge on the owner's yes.
-  The Bot'Thom Repo scan after the merge needs a new issue.
+  The Bot'Thom Repo scan after the merge: #3.
 
 ## Facts
 
