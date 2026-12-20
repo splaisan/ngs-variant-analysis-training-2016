@@ -7,10 +7,9 @@
   Check: `bash tests/test_botthom_findings.sh` prints 6 PASS lines.
   Steps after the merge: #3 (Bot'Thom Repo scan with no open HIGH or MEDIUM Code risks Finding).
 - Issue Pilot Work session runs on splaisan/ngs-variant-analysis-training-2016#3: another session does not continue it.
-  Branch `splaisan/3-bot-thom-rescan-the-repo-after-the-fix`, PR with `Closes #3`.
+  Done 2026-12-20: PR #5 merged, branch deleted. No steps after the merge, no follow-up issue.
   The Done-when is met: Bot'Thom full Repo scan 4782 (trigger `new_commit`, 2026-12-19) of
   commit `b8d9257` shows CRITICAL 0, HIGH 0, MEDIUM 0, LOW 5, INFO 21. The 3 SC1089 Findings closed.
-  Next: merge on the owner's yes. No steps after the merge.
 
 ## Facts
 
